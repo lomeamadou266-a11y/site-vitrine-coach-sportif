@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>EAL FIT, plaquette de présentation</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,600;0,700;0,800;1,800;1,900&display=swap">
+<style>
+/* --b : fond perdu (0 pour l'écran et l'imprimante, 3mm pour l'imprimeur) */
+:root{--b:0mm;--o:#ff7600;--k:#141414}
+*{box-sizing:border-box;margin:0;padding:0}body{font:500 13pt/1.5 Montserrat,Arial,sans-serif;color:var(--k);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{position:relative;width:calc(210mm + 2*var(--b));height:calc(297mm + 2*var(--b));overflow:hidden;break-after:page;background:#fff}.pg:last-child{break-after:auto}
+.pg>*{position:absolute}.k{background:var(--k);color:#fff}.o{background:var(--o)}
+.c{inset:calc(17mm + var(--b)) calc(17mm + var(--b))}
+.ph{object-fit:cover;left:0;top:0;width:100%}
+h1,h2,h3{font-style:italic;font-weight:900;line-height:1.05;text-wrap:balance}h2{font-size:38pt;letter-spacing:-.01em}h3{font-size:17pt;line-height:1.2;margin-bottom:1.5mm}
+.lead{font-size:15pt;line-height:1.5;margin-top:5mm;max-width:165mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8mm 10mm}
+.num{position:absolute;bottom:calc(8mm + var(--b));font-size:9pt;font-weight:700}.pg:nth-child(even) .num{left:calc(17mm + var(--b))}.pg:nth-child(odd) .num{right:calc(17mm + var(--b))}
+.src{font-size:8.5pt;line-height:1.4}
+a{color:inherit;text-decoration:none}
+/* 1 */
+.cv i{inset:0;background:var(--o);clip-path:polygon(64% 0,100% 0,100% 100%,36% 100%)}
+.cv .p{right:0;bottom:0;height:calc(228mm + var(--b))}
+.cv h1{font-size:47pt;line-height:1;left:calc(17mm + var(--b));top:calc(62mm + var(--b));width:100mm}
+.cv p{left:calc(17mm + var(--b));top:calc(143mm + var(--b));width:62mm;font-size:13pt;font-weight:600}
+.cv .l{left:calc(17mm + var(--b));top:calc(17mm + var(--b));width:84mm}
+.cv .t{left:calc(17mm + var(--b));bottom:calc(17mm + var(--b));font-weight:600;font-size:11pt}.cv .t b{display:block;font:italic 900 17pt/1.2 Montserrat}
+/* 2 */
+.st{display:grid;grid-template-columns:44mm 66mm 1fr;gap:7mm;margin:9mm 0 10mm}.st b{display:block;font:italic 900 31pt/1 Montserrat;color:var(--o);white-space:nowrap;margin-bottom:2.5mm}.st span{display:block;font-size:11.5pt;font-weight:600;line-height:1.4}
+</style></head><body>
+
+<section class="pg k cv"><i></i><img class="p" src="../coach.webp" alt=""><img class="l" src="../logo.svg" alt="EAL FIT">
+<h1>Le sport vient à vous</h1><p>Des séances encadrées sur place, pour les entreprises, les hôtels, les hôpitaux et toutes les structures qui veulent faire bouger leur monde.</p>
+<div class="t"><b>Coach Lome</b>Kaolack, Sénégal<br><a href="tel:+221773687742">77 368 77 42</a></div></section>
+
+<section class="pg"><img class="ph" src="photos/bienfaits.jpg" style="height:calc(112mm + var(--b));object-position:50% 35%" alt="">
+<div class="c" style="top:calc(125mm + var(--b))"><h2>Bouger protège la santé</h2>
+<div class="st"><div><b>31 %</b><span>des adultes dans le monde ne bougent pas assez.</span></div><div><b>+20 à 30 %</b><span>de risque de décès quand on ne bouge pas assez.</span></div><div><b>150 min</b><span>d’activité modérée par semaine : le minimum conseillé à un adulte.</span></div></div>
+<div class="two" style="gap:6mm 10mm"><div><h3>Le cœur</h3><p>Moins de risque d’hypertension et de maladies du cœur.</p></div><div><h3>Le diabète</h3><p>Moins de risque de diabète de type 2, et une maladie mieux maîtrisée.</p></div><div><h3>Le moral</h3><p>Moins de symptômes d’anxiété et de dépression, et un meilleur sommeil.</p></div><div><h3>Le corps</h3><p>Des muscles et des os plus solides, et moins de chutes avec l’âge.</p></div></div></div>
+<div class="num src" style="right:calc(17mm + var(--b));font-weight:500">Source : Organisation mondiale de la santé (OMS), fiche « Activité physique » et lignes directrices 2020.</div></section>
+
+<section class="pg"><img class="ph" src="photos/entreprise.jpg" style="height:calc(122mm + var(--b))" alt="">
+<div class="c" style="top:calc(134mm + var(--b))"><h2>Entreprises</h2><p class="lead">Rester assis toute la journée fatigue le corps et l’esprit. Une séance sur le lieu de travail redonne de l’énergie à vos équipes, sans déplacement pour elles.</p>
+<div class="two" style="margin-top:8mm"><div><h3>Ce que vos équipes y gagnent</h3><p>Un dos et des épaules qui bougent, moins de stress, et un moment partagé entre collègues.</p></div><div><h3>Ce que je vous propose</h3><p>Réveil musculaire, étirements au bureau, renforcement, cardio en groupe et massage sportif.</p></div></div></div>
+<div class="k" style="left:0;right:0;bottom:0;height:calc(47mm + var(--b));padding:9mm calc(17mm + var(--b)) 0;display:grid;grid-template-columns:auto 1fr;gap:9mm;align-items:start"><b style="font:italic 900 31pt/1 Montserrat;color:var(--o)">12 milliards</b><p style="font-weight:600;font-size:11pt">de journées de travail perdues chaque année dans le monde à cause de la dépression et de l’anxiété.<br><span class="src" style="font-weight:500">Source : OMS, « La santé mentale au travail ».</span></p></div><div class="num" style="color:#fff">3</div></section>
+
+<section class="pg k"><img class="ph" src="photos/hotel.jpg" style="height:calc(160mm + var(--b));object-position:78% 50%" alt="">
+<div class="c" style="top:calc(174mm + var(--b))"><h2 style="color:var(--o)">Hôtels</h2><p class="lead">Offrez à vos clients un service dont ils se souviendront : une séance avec un coach, au bord de la piscine, au jardin ou dans votre salle.</p>
+<div class="two" style="margin-top:8mm"><div><h3>Pour vos clients</h3><p>Réveil en douceur, étirements, cours en petit groupe, coaching individuel et massage sportif après l’effort.</p></div><div><h3>Pour votre hôtel</h3><p>Une activité de plus à proposer pendant les séjours et les séminaires, et des séances possibles pour votre personnel.</p></div></div></div><div class="num">4</div></section>
+
+<section class="pg"><img class="ph" src="photos/hopital.jpg" style="width:calc(88mm + var(--b));height:100%;object-position:42% 50%" alt="">
+<div class="c" style="left:calc(100mm + var(--b))"><h2 style="font-size:30pt">Hôpitaux et cliniques</h2><p class="lead" style="font-size:14pt">Le mouvement aide à prévenir la maladie, et il aide aussi à mieux vivre avec. Je suis auxiliaire de la médecine du sport, et je travaille dans le respect des consignes de vos médecins.</p>
+<div style="display:grid;gap:7mm;margin-top:9mm"><div><h3>Pour le personnel soignant</h3><p>Étirements, renforcement du dos et détente, pour des équipes souvent debout et sous pression.</p></div><div><h3>Pour les patients</h3><p>Des exercices doux et progressifs, uniquement avec l’accord du médecin.</p></div><div><h3>Pour la prévention</h3><p>Des séances de groupe pour les personnes à risque : hypertension, diabète, surpoids, manque d’activité.</p></div></div>
+<p style="margin-top:10mm;background:var(--k);color:#fff;padding:6mm;font-weight:600;font-size:12.5pt">Les séances accompagnent les soins. Elles ne remplacent ni un traitement, ni une consultation.</p></div><div class="num">5</div></section>
+
+<section class="pg o"><div class="c"><h2>Et toutes les autres structures</h2><p class="lead">Un groupe, un espace libre et une tenue confortable suffisent souvent pour commencer. Je prépare la séance selon l’âge et le niveau des participants.</p>
+<div class="two" style="margin-top:11mm;gap:9mm 10mm"><div><h3>Écoles et universités</h3><p>Donner tôt le goût de bouger, se dépenser et mieux se concentrer.</p></div><div><h3>Administrations et mairies</h3><p>Des séances pour les agents, ou ouvertes aux habitants.</p></div><div><h3>Associations et groupements</h3><p>Se retrouver, se motiver ensemble et tenir dans la durée.</p></div><div><h3>Seniors</h3><p>Garder l’équilibre, la force et l’autonomie, à un rythme adapté.</p></div></div></div>
+<img src="photos/structures.jpg" style="left:0;bottom:0;width:100%;height:calc(128mm + var(--b));object-fit:cover;object-position:50% 60%" alt=""><div class="num">6</div></section>
+
+<section class="pg"><div class="c"><h2>Mes services</h2><div class="sv"><div><svg viewBox="-240 -240 480 480"><path d="M-190 190V-190H50V190M50 -50H190V190M-230 190H230M-120 -100H-20M-120 -10H-20M-120 80H-20M110 40H130M110 115H130"/></svg><div><h3>En entreprise et sur site</h3><p>Je me déplace dans vos locaux et je fais bouger vos équipes, vos clients ou vos membres.</p></div></div><div><svg viewBox="-240 -240 480 480"><path d="M-160 40A160 160 0 1 0 160 40A160 160 0 1 0 -160 40M0 -120V-190M-55 -195H55M130 -100L165 -135M0 40L70 -40"/></svg><div><h3>En salle</h3><p>Entraînement avec le matériel de la salle, gestes corrigés pendant toute la séance.</p></div></div><div><svg viewBox="-240 -240 480 480"><path d="M-210 -10L0 -190L210 -10M-150 -50V180H150V-50M-45 180V50H45V180"/></svg><div><h3>Cours privé</h3><p>Une séance pour une seule personne, dans le lieu de son choix.</p></div></div><div><svg viewBox="-240 -240 480 480"><path d="M-190 0A190 190 0 1 0 190 0A190 190 0 1 0 -190 0M-110 0A110 110 0 1 0 110 0A110 110 0 1 0 -110 0M-30 0A30 30 0 1 0 30 0A30 30 0 1 0 -30 0"/></svg><div><h3>Personal training</h3><p>Un suivi dans la durée, avec un programme construit autour d’un objectif.</p></div></div><div><svg viewBox="-240 -240 480 480"><path d="M0 -200C70 -110 100 -60 100 -10A100 100 0 0 1 -100 -10C-100 -60 -70 -110 0 -200ZM-50 0A52 52 0 0 0 0 48M-210 135C-140 85 -70 185 0 135C70 85 140 185 210 135M-210 205C-140 155 -70 255 0 205C70 155 140 255 210 205"/></svg><div><h3>Massage sportif</h3><p>Pour relâcher les muscles et bien récupérer après l’effort.</p></div></div></div></div>
+<div class="k" style="left:0;right:0;bottom:0;height:calc(118mm + var(--b));padding:13mm calc(17mm + var(--b)) 0"><h2 style="font-size:26pt">Comment ça se passe</h2>
+<div class="two" style="margin-top:8mm;gap:7mm 10mm"><div class="et"><b>1</b><div><h3>On échange</h3><p>Vos besoins, votre public, votre espace et vos horaires.</p></div></div><div class="et"><b>2</b><div><h3>Je prépare</h3><p>Une formule adaptée au niveau et à la santé des participants.</p></div></div><div class="et"><b>3</b><div><h3>On bouge</h3><p>Je viens sur place et j’encadre chaque séance.</p></div></div><div class="et"><b>4</b><div><h3>On fait le point</h3><p>On ajuste ensemble selon les retours du groupe.</p></div></div></div></div><div class="num" style="color:#fff">7</div></section>
+<style>.sv{margin-top:9mm;display:grid;gap:5.5mm}.sv>div{display:grid;grid-template-columns:17mm 1fr;gap:7mm;align-items:center}.sv svg{width:17mm;height:17mm;fill:none;stroke:var(--o);stroke-width:24;stroke-linecap:round;stroke-linejoin:round}.sv h3{margin-bottom:.5mm}
+.et{display:grid;grid-template-columns:11mm 1fr;gap:3mm}.et>b{font:italic 900 28pt/1 Montserrat;color:var(--o)}</style>
+
+<section class="pg k"><div class="o" style="left:0;right:0;top:0;height:calc(132mm + var(--b));overflow:hidden"><img src="../coach.webp" style="position:absolute;right:0;top:calc(10mm + var(--b));width:calc(92mm + var(--b))" alt="">
+<div style="position:absolute;left:calc(17mm + var(--b));top:calc(20mm + var(--b));width:96mm;color:var(--k)"><b style="display:block;font:italic 900 92pt/.85 Montserrat;letter-spacing:-.04em">10</b><h3 style="margin-top:4mm">ans d’expérience dans le coaching fitness</h3><h2 style="font-size:22pt;margin-top:12mm">El Hadji Amadou Lome</h2><p style="margin-top:3mm;font-weight:600">Coach fitness<br>Personal trainer<br>Auxiliaire de la médecine du sport</p></div></div>
+<div class="c" style="top:calc(149mm + var(--b))"><h2 style="max-width:170mm">Parlons de votre projet</h2><p class="lead">Dites-moi qui vous êtes, combien de personnes participent et quels jours vous conviennent. Nous fixons ensemble la formule.</p>
+<div style="display:grid;grid-template-columns:1fr 36mm;gap:8mm;margin-top:10mm;align-items:center"><div><p style="font-weight:700">Appel et WhatsApp</p><a href="tel:+221773687742" style="display:block;font:italic 900 38pt/1.15 Montserrat;color:var(--o);white-space:nowrap">77 368 77 42</a><p style="font-weight:600">Kaolack, Sénégal</p></div><a href="https://wa.me/221773687742"><img src="qr-whatsapp.svg" style="width:36mm;display:block" alt="QR code WhatsApp"></a></div></div>
+<img src="../logo.svg" style="left:calc(17mm + var(--b));bottom:calc(15mm + var(--b));width:58mm" alt="EAL FIT"><p class="src" style="right:calc(17mm + var(--b));bottom:calc(16mm + var(--b));width:72mm;text-align:right">Scannez le code pour écrire sur WhatsApp.<br>Photos d’illustration : Pexels. Les personnes photographiées ne sont pas des clients.</p></section>
+</body></html>
