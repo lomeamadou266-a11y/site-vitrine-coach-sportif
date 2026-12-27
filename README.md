@@ -9,3 +9,4 @@ Site vitrine EAL FIT, Coach Lome, coach sportif à Kaolack.
 - `profil/` : photos de profil pour les réseaux, visage (`profil-eal-fit.jpg`) ou bras croisés (`profil-corps-eal-fit.jpg`), et versions rondes à fond transparent (`-rond.png`).
 - `impression/` : logo EAL FIT et dos COACH en 4 couleurs, fond transparent (PNG, PDF, SVG), pour autocollants et t-shirts.
 - `plaquette/` : plaquette de 8 pages A4 pour les entreprises, hôtels, hôpitaux et autres structures (`plaquette-eal-fit.pdf` à envoyer ou imprimer, `plaquette-eal-fit-imprimeur.pdf` avec 3 mm de fond perdu). Photos d’illustration : Pexels.
+- `video-recuperation/` : vidéo verticale de 22 s sur la récupération (`recuperation-eal-fit.mp4`), tournée par Coach Lome, avec citation, logo, signature et musique originale.
