@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><title>Affiche animée EAL FIT</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;0,700;0,800;1,800;1,900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1350px;position:relative;overflow:hidden;font:600 28px/1.3 Montserrat,Arial,sans-serif;color:#141414;background:#ff7600}
+body>*{position:absolute}
+.r{inset:0;background:linear-gradient(110deg,transparent 0 16%,#ff8a20 16% 38%,transparent 38% 55%,#ff8a20 55% 82%,transparent 82%)}
+.h{top:0;left:0;right:0;height:170px;background:#141414}.h img{position:absolute;left:60px;top:36px;width:450px}
+.h b{position:absolute;right:60px;top:52px;background:#ff7600;font:italic 800 28px/66px Montserrat;padding:0 38px;clip-path:polygon(18px 0,100% 0,calc(100% - 18px) 100%,0 100%)}
+h1{left:60px;top:226px;font:italic 900 88px/1 Montserrat;letter-spacing:-.02em}
+.p{right:0;bottom:220px;height:950px}
+ul{left:60px;top:640px;padding:0;list-style:none;display:grid;gap:14px;justify-items:start}
+li{background:#141414;color:#fff;font:italic 800 29px/62px Montserrat;padding:0 34px 0 30px;clip-path:polygon(16px 0,100% 0,calc(100% - 16px) 100%,0 100%)}
+.f{left:0;right:0;bottom:0;height:220px;background:#fff}
+.f .n{position:absolute;left:60px;top:34px}.n strong{display:block;font:800 60px/1 Montserrat;letter-spacing:-.01em}.n span{display:block;font-size:26px;margin-top:12px}.n small{display:block;font-size:22px;color:#444;margin-top:4px}
+.f .k{position:absolute;right:0;top:0;bottom:0;width:490px;background:#141414;color:#fff;clip-path:polygon(62px 0,100% 0,100% 100%,0 100%);text-align:right;padding:38px 56px 0 0}
+.k i{display:block;font:700 24px/1.2 Montserrat;color:#ff8a20}.k strong{display:block;font:800 52px/1.15 Montserrat;white-space:nowrap;margin:4px 0}.k span{font-size:24px}
+
+/* animation : 8 s, une seule fois */
+*{animation-fill-mode:both!important}
+.r{inset:0 -300px;animation:rayures 8s linear}@keyframes rayures{from{transform:translateX(-220px)}to{transform:translateX(120px)}}
+.h{z-index:3;animation:rideau .7s 1.1s cubic-bezier(.7,0,.2,1)}@keyframes rideau{from{height:1350px}to{height:170px}}
+.h img{transform-origin:0 0;animation:logo .7s 1.1s cubic-bezier(.7,0,.2,1)}@keyframes logo{from{transform:translate(75px,560px) scale(1.8)}to{transform:none}}
+.h b{animation:droite .5s 1.8s cubic-bezier(.2,.8,.2,1)}@keyframes droite{from{transform:translateX(480px)}to{transform:none}}
+.p{transform-origin:100% 100%;animation:coach .8s 1.5s cubic-bezier(.2,.8,.2,1),zoom 6s 1.5s ease-out}@keyframes coach{from{translate:640px 0}to{translate:0 0}}@keyframes zoom{from{scale:.96}to{scale:1}}
+h1 span{display:block;animation:gauche .5s cubic-bezier(.2,.8,.2,1)}@keyframes gauche{from{transform:translateX(-620px)}to{transform:none}}
+h1 span:nth-child(1){animation-delay:1.9s}h1 span:nth-child(2){animation-delay:2.02s}h1 span:nth-child(3){animation-delay:2.14s}h1 span:nth-child(4){animation-delay:2.26s}
+li{animation:gauche .5s calc(2.9s + var(--i)*.3s) cubic-bezier(.2,.8,.2,1)}
+.f{z-index:2;animation:monte .5s 1.2s cubic-bezier(.2,.8,.2,1)}@keyframes monte{from{transform:translateY(230px)}to{transform:none}}
+.k strong{transform-origin:100% 50%;animation:pouls .6s 5s ease-in-out 3}@keyframes pouls{50%{transform:scale(1.07);color:#ff8a20}}
+</style></head><body>
+<div class="r"></div><div class="h"><img src="../logo.svg" alt="EAL FIT"><b>Sur rendez-vous</b></div>
+<h1><span>Votre</span><span>coach</span><span>sportif à</span><span>Kaolack</span></h1>
+<img class="p" src="../coach.webp" alt="Coach Lome">
+<ul><li style="--i:0">En salle</li><li style="--i:1">En entreprise</li><li style="--i:2">Cours privé</li><li style="--i:3">Personal training</li><li style="--i:4">Massage sportif</li></ul>
+<div class="f"><div class="n"><strong>COACH LOME</strong><span>Coach fitness • Personal trainer</span><small>Auxiliaire de la médecine du sport</small></div>
+<div class="k"><i>Appel et WhatsApp</i><strong>77 368 77 42</strong><span>Kaolack, Sénégal</span></div></div>
+</body></html>

@@ -4,4 +4,4 @@ Site vitrine EAL FIT, Coach Lome, coach sportif à Kaolack.
 
 - `index.html`, `coach.webp`, `logo.svg`, `manifest.json`, `icone-*.png` : le site à mettre en ligne chez un hébergeur. Aucune installation ni compilation.
 - `version-claude/` : la version affichée sur claude.ai. Seuls l'en-tête de la page et le lien du bouton « Partager à un ami » changent.
-- `affiche/` : affiche (`affiche-eal-fit.jpg`) et photo signée (`photo-signee-eal-fit.jpg`) à partager, avec leurs sources.
+- `affiche/` : affiche (`affiche-eal-fit.jpg`), affiche animée (`affiche-animee-eal-fit.mp4`) et photo signée (`photo-signee-eal-fit.jpg`) à partager, avec leurs sources.
