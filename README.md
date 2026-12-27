@@ -6,3 +6,4 @@ Site vitrine EAL FIT, Coach Lome, coach sportif à Kaolack.
 - `version-claude/` : la version affichée sur claude.ai. Seuls l'en-tête de la page et le lien du bouton « Partager à un ami » changent.
 - `affiche/` : affiche (`affiche-eal-fit.jpg`), affiche animée avec musique (`affiche-animee-musique-eal-fit.mp4`) ou muette (`affiche-animee-eal-fit.mp4`) et photo signée (`photo-signee-eal-fit.jpg`) à partager, avec leurs sources.
 - `fond-ecran/` : fonds pour téléphone. Les fichiers `-8k.jpg` (3543 × 7680) sont la version à utiliser.
+- `profil/` : photo de profil pour les réseaux (`profil-eal-fit.jpg`) et version ronde à fond transparent (`profil-eal-fit-rond.png`).
